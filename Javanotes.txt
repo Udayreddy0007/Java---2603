@@ -1,0 +1,295 @@
+—   Java – 2603 
+ 
+ 
+
+ --------> Date : 23/12/26
+ 
+—--> What is java : Java is a high level object oriented programming  
+         
+       —-- which is developed by james gosling and his team at sun micro system 
+             In 1995  
+    
+        —- later java is led by oracle still now oracle is trying make it more powerful  
+        — it is a platform independent language 
+            You can write the code on window system and  run that compiled programm on the Linux  system 
+—-- By using java we can  
+            Develop a web application 
+            Platform application 
+            Mobile application 
+            Enterprise application     
+
+
+
+—- for every six the oracle releases new version of java with minor change 
+—> current version is 27
+
+
+
+
+How code is executed ?
+
+—---> we write java code (hello.java)–>compile this code (javac)—> byte code generated (Hello . class) →   execute the byte code(JVM)  —->  code is runned (JRE)--->(output is displayed)
+
+
+
+
+
+
+
+
+ —-- Feature of JAVA 
+    
+ — Simple : java is simple language easy to understand the  programming syntax  than other programming language syntax   
+   
+  — Secure  : java  secure the applications  
+       – it does not supports direct pointer manipulation 
+   – it provides bytecode verification and runtime security mechanisms  
+
+   — Robust : Java is designed to reduce the programming error  
+             - it provides  
+                Exception handling
+                Automatic garbage collection 
+                Strong type checking  
+                Memory management  
+    
+     – Multitheread : 
+It supports multithreading 
+- a thread is small unit of execution   
+
+
+
+   -Portable : java bytecode can run on different systems with the compatible jvm implementation 
+
+ – Dynamic : java can load classes and libraries at runtime 
+
+– object oriented : java follows the object oriented programming (OOPs) approach 
+     
+   – it organizes programs using classes and objects 
+  – it supports four major OOPS principles  
+            
+          —>Encapualtion  
+          —> Inheritance  
+          —> Polymorphism 
+           —> Abstraction   
+ 
+— High performance  :  Java provides good performance through JIT (Just -in -time)
+           Compiler  
+  
+— JIT compiler converts the frequently executed bytecode into the native machine code during the Runtime    
+    
+
+
+
+—> Programmer write the java code in a java file (filename.java) using the .java extension
+
+
+—-> Java compiler compiles the code (javac  filename.java)
+
+
+—> compiler then generates  bytecode in a filename.class file 
+
+
+
+—->  JVM executes the bytecode 
+—-> JVM translates the bytecode into machine instructions for underlying  the platform 
+Using the interpretation and JIT compilation 
+
+
+
+
+                
+ where java is written   
+      
+ —> In an IDE (integrated development environment ) 
+
+   —> intellIDJ , eclipse  , notepad ++ , VS code  
+    
+            —-> VS code – light weight 
+
+
+
+—---> to compile the source code we use java compiler 
+                
+We have to install a kit we call it as jdk (java development tool kit )
+
+
+
+Setting up the things  
+
+
+  — Open browser search for jdk download 
+          
+Use this link   
+https://www.oracle.com/in/java/technologies/downloads/  
+
+
+Download java 25  
+
+
+After successfully downloading    it  
+ For conformation type these commands in your command prompt  
+  
+java –version — you get the version name  
+ 
+javac –version  – you get compiler version name  
+ 
+  If you wont get any compiler version name instead if you get any not found , error like this ‘
+ 
+
+— then you have setup the env variable  
+
+   
+
+—--> Install an IDE VS code  
+    
+ – open browser search for vs code download  
+          Use the below link
+       https://code.visualstudio.com/download  
+
+
+— choose your OS and download accordingly   
+   
+  
+
+
+----> Date : 24/12/26
+
+
+  
+  ----> First java code :  
+
+    ---- IN java we write instructions for the computer to execute . But java follows a particular structure   
+         
+         Evey keyword and symbol has a specific purpose 
+
+         Syntax : 
+            
+               public class className {
+
+                 public static void main(String[] args){
+
+
+                    System.out.println("Hello Java");
+                 }
+
+              }
+
+
+    
+
+    --- class classname 
+     
+       --- class is a blueprint or template used to create object in java 
+          
+           -- class  is a keyword in java 
+           -- classname(hello) is a name of the class 
+           -- we are cretaing a class named hello  
+
+           ---> in java the files are stored with .java extension 
+
+           the file name is considered as class  name 
+
+
+    --- after class we can see open flower brace({})
+
+         -- this indicates the beginning of the class body 
+         -- whatever we write inside these brace belongs to the the hello class 
+         -- java needs to know where the class definition starts and ends 
+
+  
+    --- public static void main(String[] args)
+          
+          -- This is the most impoertant line in a biginner's java 
+
+
+    Let us divide into individual parts  
+
+       
+       -- public :  means accessible from anywhere , subject to java 's access rules  
+
+       Note : JVM needs to be  able to access the main method to start program execution 
+
+
+       -- static : means a method belongs to the class 
+
+      
+       -- void : void means the method does not return any value
+
+
+       -- main : Main is the name of the method 
+
+
+       -- String[] : String is class in java  it is used to represent text  
+
+           []  -- Square bracket indicates an array 
+               -- array can store multiple values  
+
+      -- args : it is a variable name   
+
+
+      --- the braces  started from  this public static void main(String[] args) { }
+
+             --- This indicates the beginning of the main method  
+
+
+
+    --- System.out.println("Hello java" ); 
+
+      -- This statement prints the output on the console  
+
+      -- System : it is predefined class available in java 
+        
+            -- it provides access to useful system related functionality 
+
+      -- out : out is  a static field inside the System class 
+        
+      -- println() -- it is a method prints the given content on the console 
+                       after printing it moves the cursor to the next 
+
+
+
+------> After complition of writing the code we have to compile the code  by writing this command on the terminal  
+              
+              javac filename.java 
+    
+    --- a new file with byte code is generate and stored with  filename.class 
+
+    --- then you have to execute the code to print the statements on the console by using this command   
+
+             java filename.java or java filename 
+       
+
+
+------> Data : a piece of information is called data  
+      
+      Name = uday  , address , phone no   
+
+      --- but the information is stored in different ways / formates that's where 
+             data types comes into the picture  
+
+    
+    ---> In java the data types divided into two types 
+
+      1. Primitive data types : the data types which are already predefined in the java 
+   
+          -- byte 
+          -- short 
+          -- int 
+          -- long 
+          -- float 
+          -- double 
+          -- char
+            
+      
+      2. Non-primitive data types :  The data types which are defined by the user 
+  
+          -- Strings 
+          -- Array 
+          -- Class 
+          -- Object 
+          -- interfaceses
+
+        
+
+       
+
