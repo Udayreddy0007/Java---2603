@@ -272,22 +272,122 @@ javac –version  – you get compiler version name
 
       1. Primitive data types : the data types which are already predefined in the java 
    
-          -- byte 
-          -- short 
-          -- int 
-          -- long 
-          -- float 
-          -- double 
-          -- char
-            
+          -- byte :  to store small whole numbers 
+                      it occupies 1 byte of memory 
+                      1 byte = 8bits
+
+                ex : 25 , 27 , 28 
+        
+          -- short : to store small range of whole numbers 
+                          it occupies 2 bytes of memory 
+
+                    ex :2026 , 2045 
+          
+          -- int : to store Normal whole numbers 
+                       it occupies 4 bytes of memory 
+
+                    ex :  10000 , 50000
+          
+          -- long  : to store large whole numbers 
+                       it occupies 8 byte of memory 
+                       we use L at the end of the literal 
+                      ex : 800000000000000L
+          
+          -- float  : to store the decimal numbers with approximately 6-7 significant decimal digits precision 
+                        we use at the end of the number f 
+
+                        it occupies 4 bytes of memory 
+                    
+                    ex :  99.5f
+          
+          -- double : to store the decimal numbers with approximately 15 =16 significant decimal digits precision 
+                            
+                            it occupies 8 bytes of memory
+                          ex : 67.76 
+          
+          -- char : to store a single character  
+                    it occupies 2 bytes off memory
+
+                  we use single  ('') for char data type 
+
+
+            -- boolean : it stores only true / false 
       
       2. Non-primitive data types :  The data types which are defined by the user 
   
-          -- Strings 
-          -- Array 
-          -- Class 
-          -- Object 
+          -- Strings  : String is used to store  a sequence of characters 
+
+                   ex :  uday 
+
+                  we use "" for storing the string value    
+
+
+          -- Array  : An array is used to store multiple values of same data type in a single variable 
+              
+              dataType[] variableName = {data }
+
+
+          -- Class  : A class is ablue print used to create  objects 
+                 
+                  class className {
+
+                     properties ;
+                  }
+                
+          -- Object : is an instance of class 
+                  
+                    className objectName = new className();
+                  
           -- interfaceses
+
+
+-----> Variables is JAVA :  
+
+          ---> A variable is a named memory location used to store data in the Java program  
+
+
+   --- whenever we want to store some info and use it later in our program , We use variable 
+
+
+
+     ex : 
+
+       studentName  , studentAge , studentMarks , studentRollNo
+
+
+      --- declaration  of variable 
+
+         - before using the variable we need to declare it  
+
+       syntax : 
+
+         dataType variableName;
+
+          
+      ex :  
+              String studentName;   
+     
+
+   ----> variable initialization : 
+
+             means assigning a value to a variable 
+
+
+
+        for the above studentName ex we are assigning a value 
+
+        String stduentName = "Uday";
+
+  
+ 
+
+ --------> Note : // is used to write comments inside the java program 
+
+             
+
+
+      
+              
 
         
 
