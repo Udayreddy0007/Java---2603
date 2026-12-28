@@ -383,6 +383,91 @@ javac –version  – you get compiler version name
 
  --------> Note : // is used to write comments inside the java program 
 
+
+
+ -----> Date : 28/12/26
+
+  
+
+  -------> Type casting : The process of converting one data type value to another data type value 
+
+          
+          there are two way of converting they are 
+
+          1. Widening  casting (implict) --- small data types are convereted into large data types
+
+
+            byte-> short -> int -> long -> float -> double 
+
+            char also widen to int , long , float , or double 
+
+                -- java perform this conversion automatically 
+
+          
+          2. Narrowing casting(explicitly):converting the larger data types into smaller data types 
+
+            in this case , We need to manually specify the target data types 
+
+
+            syntax :  
+                       targetDatatype vaiableName  = (targetDatatype) value;
+
+              
+  
+  -----> Operators in java : Operators are special symbols used to perform operations on variables and value 
+
+
+            ex : if we want to add two numbers . we use the '+' operator 
+
+        -- java provides different  types of operators they are 
+
+      
+      1. Arithematic operators : used to perform mathematical calculations 
+         
+          (+ , - , * , /(quotient value ) , %(give remainder))
+
+        
+      2. Realtional operators : are used to compare two values 
+        
+         the result will always be a boolean value (true or false )
+
+         ( ==(equals) , !=(not equals) , > , < , >=)
+
+      
+      3. Logical operators : are used to combine multiple conditions
+        
+            (&& (AND)   ,  ||(OR) , !(NOT))
+
+            && -- when the both conditions are true then only the output is true 
+
+            ||  -- Retruns true atleast one condition must be true 
+
+            ! -- reverse  the boolean result 
+
+      
+      4. Assignement operators : are used to assign or update the values in the variable 
+
+       (= , += , -=, *= , /= , %=)
+
+
+       5. increment/decrement oprators : These operators are used to increase or decrease  a variable'value by one 
+        
+        (++ , --)
+
+
+        6. Ternary operator : is a shortand way of writing  a if else conditions 
+
+         Syntax :  
+                    
+                    condition ? value 1 : value 2
+
+                    value 1-- treated as true 
+                    value 2-- treated as false 
+
+        
+        7. Bitwise operators :  perform operations on individual bits of integer values 
+
+      (&(Bitwise AND) , |(Bitwise OR) , ^(Bitwise XOR) , ~(Bitwise complement )   , >(Right shift) , >>>(Unsigned right shift)) 
              
 
 
