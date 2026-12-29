@@ -471,10 +471,117 @@ javac –version  – you get compiler version name
              
 
 
-      
-              
+----> Date : 29/12/26
 
-        
 
-       
+-----> What are conditional statements in java ?
+
+   --- statements are used to make decisions in the java programming based on the certain conditions 
+
+
+   --- Conditional statements helps the program to decide which block of code should execute based on whether  a condition is true or false 
+
+
+   
+  --- types of conditonal statements : 
+
+
+    1. if statement :  Executes code when a condition is true  
+          
+            Syntax : 
+               
+                if(condtion){
+
+                  // code executes if condition is true 
+                }
+
+          Note : if the condition is false , Java skips the code inside the if block 
+
+
+    2. if-else statement : Executes one block if the condition is true and another if it is false
+
+          Syntax : 
+
+                     if(condition){
+
+                           // executes when the condtion is true 
+                     } 
+                     else{
+
+                      // executes when the conditon is false 
+                     }
+
+    3.if-else-if ladder  : Check multiple conditions one after another 
+
+       Note : Java checks the code from the top to bottom 
+
+       -- imagine if the first condition that becomes true will execute its corresponding block and remaining 
+          conditions will be skipped 
+
+          Syntax  :  
+
+                    if(condition1 ){
+
+                      // code1
+                    }
+                    else if (condition 2){
+
+                      // code 2
+                    }
+                    else if (condition3) {
+                      
+                      code3
+
+                    }
+                    else{
+
+                      // default code 
+                    }
+                   
+
+    4. Nested if statement :  An if statement inside another if statement 
+
+         syntax : 
+
+                   if(condition1){
+
+                    if(condition2){
+
+                      // code executes only when the both conditions are true 
+                    }
+                   }
+
+    5. Switch : Selects one option from the mutiple possible cases 
+
+           
+           -- Instead of writing multiple conditions if-else-if conditions 
+           we  can use switch  statement when comparing one expression against different cases
+
+
+           Syntax : 
+
+              Switch(variable){
+
+                    Case value1: 
+                     // code 
+                     break;
+
+                    Case value2:
+                    //code 
+                    break;
+
+                    default:
+                     // Default code 
+
+              }
+
+        Switch - starts the selection statements 
+
+        Case - Define  a possible matching value 
+
+        break - Exits the switch statement 
+
+        default - executes when the no case matches 
+
+
 

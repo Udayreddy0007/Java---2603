@@ -46,5 +46,28 @@ public class Operators {
 
         // System.out.println(a);
 
+        // Increment and decrement operators
+
+        // int a = 10;
+        // a++; // adding +1 to the orginal value -- 11
+        // System.out.println(a);
+
+        // int b = 20;
+        // b--; // subtracting -1 from the orginal value -- 19
+        // System.out.println(b);
+
+        // Ternary operator
+
+        // int age = 20;
+        // String result = (age >= 20) ? "eligible to vote" : "not eligible to vote"; //
+        // (if{true}else{false}
+        // System.out.println(result);
+
+        // Binary Operator
+
+        // int a = 2;
+        // int b = 10;
+        // System.out.println(a & b);
+        // System.out.println(a | b);
     }
 }
