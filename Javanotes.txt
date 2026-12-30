@@ -585,3 +585,74 @@ javac –version  – you get compiler version name
 
 
 
+-------> Date : 30/12/26
+
+    ----> if-else-if ladder program , nested if program , switch programs done 
+
+
+  
+
+  ------> Looping control statements :
+
+       Lopping control statements are used to execute a block of code repeatedly until a particular condtion become false 
+
+    
+    Type of loops in java  
+
+    1. For loop : Used when we know how many times we want to execute a block of code 
+
+
+          syntax :  
+                 
+                  for(initialization ;  stopping condition;  update (increment)){
+
+
+
+
+                  }
+
+       initialization : Starting value 
+
+       stopping condition : Checks whether the loop should continue 
+
+       update : increase or decrease value (inc / dec)
+
+    
+    2. While loop :   is used to execute to a block of code as long as given condition is true 
+
+       Note : in while loop the condition is checked before executing the code 
+
+
+       Syntax : 
+                  
+                  initialization ;
+
+
+                  while(condition){
+
+
+                    // code to execute 
+                    update;
+                  }
+
+    
+    3. do while loop : it is similar to while loop  but there is one important difference 
+
+                        In do-while , the code executes atleast once . even the if condition is false 
+                    
+                        Why ?  -- condition is only checked after executing the loop body 
+
+
+    Syntax --- 
+
+           initialization;
+
+           do{
+
+            // code is executed
+            Update;
+           }
+           while(condition);
+
+  Note : Notice the semicolon ; at the end of the while condition 
+          
