@@ -655,4 +655,74 @@ javac –version  – you get compiler version name
            while(condition);
 
   Note : Notice the semicolon ; at the end of the while condition 
+
+
+
+  ------> Date : 31/12/26
+
+
+   ---- Arrays  in java : Array is data structure used to store multiple values of same data type in a single 
+                            variable 
+                    
+        ex : imagine you are storing 5 students marks 
+
+        without an array 
+
+        int mark1=50;
+         int mark2=60;
+          int mark3=80;
+          int mark4 =90;
+          int mark5=75;
+
+
+      with an array 
+
+      int[] marks={50,60,80,90,75};
+
+  ----> how does an array works ?
+
+    --- each value is stored at a position called index 
+
+      -- Array structure 
+               
+                50,60,80,90,75
+      index      0  1  2  3   4
+
+
+      if you want access any value from the array structure you have follow the syntax  
+
+        System.out.println(marks[3]) ;  // output as 90 
+
+    
+----> How to decalre an array 
+
+    --- array declaration 
+
+     dataType[]  arrayName(variable name);
+
+     int[] numbers ={50,60,80,90,75};
+
+  
+  -----> How to find the length 
+
+
+    --- we use the length property to find the length of an array 
+    i.e the number of elements in an array 
+
+    System.out.println(arrayName.length);
+
+  
+  -----> iterating through an array using the for loop ?
+
+      
+      --- if we have 1000 values in an array?
+
+  ---- Do we need to write thousand statements to access each array element 
+
+  no not needed instead we can loop to access all the elements 
+
+  
+
+
+
           
